@@ -1,0 +1,19 @@
+
+  TCP_project
+  │
+  ├── server.cpp
+  ├── Makefile
+  ├── README.md
+  │   
+  ├── server_directory1
+  │   ├── client.cpp
+  │   ├── rfc1234.txt
+  │   └── rfc3457.txt
+  │ 
+  ├── server_directory2
+  │   ├── client.cpp
+  │   ├── rfc123.txt
+  │   └── rfc2345.txt  
+  │
+  │
+  └── other_client_directories...
